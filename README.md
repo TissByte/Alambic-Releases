@@ -2,9 +2,10 @@
   <img src="banner.webp" width="820" alt="TissByte">
 </p>
 <p align="center">
-  <img src="logo.png" width="128" alt="Alambic">
+  <img src="logo.png" width="128" alt="Alambic DIY">
 </p>
 
+<h1 align="center">Alambic DIY</h1>
 <h3 align="center">The e-liquid workshop that watches your scale.</h3>
 
 <p align="center">
@@ -33,7 +34,7 @@
 macOS 14 or later, Apple silicon or Intel.
 
 1. Download `Alambic-<version>.dmg` from the [latest release](https://github.com/TissByte/Alambic-Releases/releases/latest).
-2. Open it and drag **Alambic** onto **Applications**.
+2. Open it and drag **Alambic DIY** onto **Applications**.
 3. The app is not notarized, so macOS refuses it the first time. On macOS 15 or later: open it once, then choose **Open Anyway** in System Settings, Privacy & Security. On macOS 14: right-click it, **Open**, **Open**.
 
 The app then says when a newer version exists, and installs it when asked. Each release lists the SHA-256 of its disk image.
