@@ -1,0 +1,49 @@
+<p align="center">
+  <img src="banner.webp" width="820" alt="TissByte">
+</p>
+<p align="center">
+  <img src="logo.png" width="128" alt="Alambic">
+</p>
+
+<h3 align="center">The e-liquid workshop that watches your scale.</h3>
+
+<p align="center">
+  <a href="https://github.com/TissByte/Alambic-Releases/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/TissByte/Alambic-Releases?label=download&color=FBE9C0&labelColor=121110&style=for-the-badge"></a>
+</p>
+<p align="center">
+  <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-14%2B-FBE9C0?labelColor=121110&logo=apple&logoColor=white">
+  <img alt="French and English" src="https://img.shields.io/badge/languages-FR%20%7C%20EN-FBE9C0?labelColor=121110">
+  <img alt="No account, no analytics" src="https://img.shields.io/badge/account%20%26%20analytics-none-FBE9C0?labelColor=121110">
+</p>
+
+<p align="center">
+  <img src="workshop.jpg" width="820" alt="A recipe in the workshop: the bottle in the middle, the doses in milliliters and grams under it">
+</p>
+
+- **Exact doses.** Volume, strength, ratio and flavors give every dose in milliliters and in grams, with a warning when something cannot work.
+- **The camera reads your scale.** Point an iPhone or a webcam at its display and pour: beeps draw closer, a long note says stop, the next ingredient comes by itself.
+- **A cellar.** Bottles rest while their steeping days are counted, and your tasting notes stay with the recipe.
+
+<p align="center">
+  <img src="pouring.jpg" width="820" alt="Pouring in front of the camera: what is left to pour counts down as the bottle fills">
+</p>
+
+## Install
+
+macOS 14 or later, Apple silicon or Intel.
+
+1. Download `Alambic-<version>.dmg` from the [latest release](https://github.com/TissByte/Alambic-Releases/releases/latest).
+2. Open it and drag **Alambic** onto **Applications**.
+3. The app is not notarized, so macOS refuses it the first time. On macOS 15 or later: open it once, then choose **Open Anyway** in System Settings, Privacy & Security. On macOS 14: right-click it, **Open**, **Open**.
+
+The app then says when a newer version exists, and installs it when asked. Each release lists the SHA-256 of its disk image.
+
+## The scale
+
+The camera needs a scale with a seven-segment display, in grams, with tenths or hundredths. A practice scale, drawn on screen, teaches the gesture without a drop of liquid, and every recipe can be mixed by hand without a camera.
+
+This is a first version. The reading has been tested on simulated displays so far: keep an eye on the scale itself.
+
+Your recipes stay on your Mac, and pictures from the camera are never saved. Nicotine is toxic by contact and ingestion: wear gloves, and keep it out of reach of children and pets.
+
+<p align="center"><sub>© 2026 TissByte. Proprietary software, all rights reserved.</sub></p>
