@@ -22,7 +22,8 @@
 </p>
 
 - **Exact doses.** Volume, strength, ratio and flavors give every dose in milliliters and in grams, with a warning when something cannot work.
-- **The camera reads your scale.** Point an iPhone or a webcam at its display and pour: beeps draw closer, a long note says stop, the next ingredient comes by itself.
+- **The camera reads your scale.** Point an iPhone or a webcam at its display and pour: the sound climbs as in a bottle being filled, beeps draw closer, a long note says stop, the next ingredient comes by itself.
+- **A tune for each recipe.** Every ingredient has its note, which rings when the dose is in. Shaken, the bottle plays them all.
 - **A cellar.** Bottles rest while their steeping days are counted, and your tasting notes stay with the recipe.
 
 <p align="center">
