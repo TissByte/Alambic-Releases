@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="workshop.jpg" width="820" alt="A recipe in the workshop: the bottle in the middle, the doses in milliliters and grams under it">
+  <img src="workshop.jpg" width="820" alt="A recipe for ten bottles in the workshop: the bottle in the middle with its marks in milliliters, the doses in milliliters and grams under it">
 </p>
 
 - **Exact doses.** Volume, strength, ratio and flavors give every dose in milliliters and in grams, with a warning when something cannot work.
