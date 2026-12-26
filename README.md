@@ -22,6 +22,7 @@
 </p>
 
 - **Exact doses.** Volume, strength, ratio and flavors give every dose in milliliters and in grams, with a warning when something cannot work.
+- **A ready-made base.** Pour PG and VG apart, or one base bought already mixed, 50/50 or any other ratio: a single dose takes their place, and the app gives the ratio the bottle ends with.
 - **The camera reads your scale.** Point an iPhone or a webcam at its display and pour: the sound climbs as in a bottle being filled, beeps draw closer, a long note says stop, the next ingredient comes by itself.
 - **A tune for each recipe.** Every ingredient has its note, which rings when the dose is in. Shaken, the bottle plays them all.
 - **Several bottles.** Ten bottles of 30 ml are one liquid of 300 ml, mixed in one go. The app then says what each bottle weighs on the scale, and in the cellar they leave one by one.
