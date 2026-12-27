@@ -21,14 +21,15 @@
   <img src="workshop.jpg" width="820" alt="A recipe in the workshop: its settings on the left, each dose at its height in a graduated cylinder with the syringe to take">
 </p>
 
-- **A recipe to your taste.** Pick up to three tastes, how sweet and how fresh: three recipes follow, and one click opens one in the workshop.
+- **A recipe in four questions.** Your tastes, their character, the bottle, and the recipe is ready. A cylinder fills beside them with your answers.
 - **Exact doses.** Bottle, strength, base and flavors give every dose in milliliters, with a warning when something cannot work.
 - **The right syringe.** Each dose comes with the syringe to take, among yours, and a line where the plunger has to stop. Put in another amount, and the next doses adapt as far as they can.
 - **A ready-made base.** Pour PG and VG apart, or one base bought already mixed, 50/50 or any other ratio: a single dose takes their place, and the app gives the ratio the bottle ends with.
 - **Or a scale, read by the camera.** Point an iPhone or a webcam at its display and pour: the sound climbs as in a bottle being filled, beeps draw closer, a long note says stop, the next ingredient comes by itself.
 - **A tune for each recipe.** Every ingredient has its note, which rings when the dose is in. Shaken, the bottle plays them all.
 - **Several bottles.** Ten bottles of 30 ml are one liquid of 300 ml, mixed in one go. The app then says what each bottle weighs on the scale, and in the cellar they leave one by one.
-- **A cellar.** Bottles rest while their steeping days are counted, and your tasting notes stay with the recipe.
+- **A cellar and your opinion.** Bottles rest while their steeping days are counted. Stars, quick words and remarks tell one batch from the next, and the recipe is one click away to be adjusted.
+- **Your flavors, compared.** Paste the link of a product found in a shop: it goes under the flavor of your recipes, with its price per milliliter, your stars and your remarks. The app never reads the page: shops open in your browser.
 - **Stock and cost.** Each container keeps its lot, its date, its price and what is left. A bottle that is stored takes its doses off it, and the workshop says what it costs. With an empty stock, the workshop keeps to the doses.
 - **A number, a label, a record.** Every bottle gets a batch number, a label at true size and a one-page record of what went in. If a lot turns out to be bad, the register gives the bottles it went into.
 
