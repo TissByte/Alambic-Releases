@@ -6,7 +6,7 @@
 </p>
 
 <h1 align="center">Alambic DIY</h1>
-<h3 align="center">The e-liquid workshop that watches your scale.</h3>
+<h3 align="center">E-liquid recipes to your taste, by syringe or on the scale.</h3>
 
 <p align="center">
   <a href="https://github.com/TissByte/Alambic-Releases/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/TissByte/Alambic-Releases?label=download&color=FBE9C0&labelColor=121110&style=for-the-badge"></a>
@@ -18,12 +18,14 @@
 </p>
 
 <p align="center">
-  <img src="workshop.jpg" width="820" alt="A recipe for ten bottles in the workshop: the bottle in the middle with its marks in milliliters, the doses in milliliters and grams under it">
+  <img src="workshop.jpg" width="820" alt="A recipe in the workshop: its settings on the left, each dose at its height in a graduated cylinder with the syringe to take">
 </p>
 
-- **Exact doses.** Volume, strength, ratio and flavors give every dose in milliliters and in grams, with a warning when something cannot work.
+- **A recipe to your taste.** Pick up to three tastes, how sweet and how fresh: three recipes follow, and one click opens one in the workshop.
+- **Exact doses.** Bottle, strength, base and flavors give every dose in milliliters, with a warning when something cannot work.
+- **The right syringe.** Each dose comes with the syringe to take, among yours, and a line where the plunger has to stop. Put in another amount, and the next doses adapt as far as they can.
 - **A ready-made base.** Pour PG and VG apart, or one base bought already mixed, 50/50 or any other ratio: a single dose takes their place, and the app gives the ratio the bottle ends with.
-- **The camera reads your scale.** Point an iPhone or a webcam at its display and pour: the sound climbs as in a bottle being filled, beeps draw closer, a long note says stop, the next ingredient comes by itself.
+- **Or a scale, read by the camera.** Point an iPhone or a webcam at its display and pour: the sound climbs as in a bottle being filled, beeps draw closer, a long note says stop, the next ingredient comes by itself.
 - **A tune for each recipe.** Every ingredient has its note, which rings when the dose is in. Shaken, the bottle plays them all.
 - **Several bottles.** Ten bottles of 30 ml are one liquid of 300 ml, mixed in one go. The app then says what each bottle weighs on the scale, and in the cellar they leave one by one.
 - **A cellar.** Bottles rest while their steeping days are counted, and your tasting notes stay with the recipe.
@@ -31,7 +33,7 @@
 - **A number, a label, a record.** Every bottle gets a batch number, a label at true size and a one-page record of what went in. If a lot turns out to be bad, the register gives the bottles it went into.
 
 <p align="center">
-  <img src="pouring.jpg" width="820" alt="Pouring in front of the camera: what is left to pour counts down as the bottle fills">
+  <img src="pouring.jpg" width="820" alt="A dose to draw: 15.25 ml in a 20 ml syringe, with a line where the plunger has to stop">
 </p>
 
 ## Install
@@ -54,7 +56,7 @@ Three sizes, on A4 sheets, on a roll or as a PDF, in English or in French. The h
 
 ## The scale
 
-The camera needs a scale with a seven-segment display, in grams, with tenths or hundredths. A practice scale, drawn on screen, teaches the gesture without a drop of liquid, and every recipe can be mixed by hand without a camera.
+The camera needs a scale with a seven-segment display, in grams, with tenths or hundredths. A practice scale, drawn on screen, teaches the gesture without a drop of liquid, and no scale is needed with syringes.
 
 The reading has been tested on simulated displays so far: keep an eye on the scale itself.
 
