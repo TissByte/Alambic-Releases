@@ -18,13 +18,14 @@
 </p>
 
 <p align="center">
-  <img src="workshop.jpg" width="820" alt="A recipe in the workshop: its settings on the left, each dose at its height in a graduated cylinder with the syringe to take">
+  <img src="workshop.jpg" width="820" alt="A recipe in the workshop: one line for each dose with the syringe to take, its sliders, and the doses in a graduated cylinder">
 </p>
 
 - **A recipe in four questions.** Your tastes, their character, the bottle, and the recipe is ready. A cylinder fills beside them with your answers.
-- **Exact doses.** Bottle, strength, base and flavors give every dose in milliliters, with a warning when something cannot work.
+- **Exact doses.** Bottle, strength, flavors and base give every dose in milliliters, with a warning when something cannot work. Each one is a line that folds: closed, it says what to pour; open, it shows its sliders.
 - **The right syringe.** Each dose comes with the syringe to take, among yours, and a line where the plunger has to stop. Put in another amount, and the next doses adapt as far as they can.
-- **A ready-made base.** Pour PG and VG apart, or one base bought already mixed, 50/50 or any other ratio: a single dose takes their place, and the app gives the ratio the bottle ends with.
+- **A base bought ready, or not.** One base already mixed, 50/50 or any other ratio, is one dose, and the app gives the ratio the bottle ends with. If you mix PG and VG yourself, one click takes the two apart.
+- **Whole boosters.** One, two, three or as many as fit, with the strength you get. For any other strength, the app says how many to open.
 - **Or a scale, read by the camera.** Point an iPhone or a webcam at its display and pour: the sound climbs as in a bottle being filled, beeps draw closer, a long note says stop, the next ingredient comes by itself.
 - **A tune for each recipe.** Every ingredient has its note, which rings when the dose is in. Shaken, the bottle plays them all.
 - **Several bottles.** Ten bottles of 30 ml are one liquid of 300 ml, mixed in one go. The app then says what each bottle weighs on the scale, and in the cellar they leave one by one.
@@ -32,9 +33,10 @@
 - **Your flavors, compared.** Paste the link of a product found in a shop: it goes under the flavor of your recipes, with its price per milliliter, your stars and your remarks. The app never reads the page: shops open in your browser.
 - **Stock and cost.** Each container keeps its lot, its date, its price and what is left. A bottle that is stored takes its doses off it, and the workshop says what it costs. With an empty stock, the workshop keeps to the doses.
 - **A number, a label, a record.** Every bottle gets a batch number, a label at true size and a one-page record of what went in. If a lot turns out to be bad, the register gives the bottles it went into.
+- **Five themes.** Copper, porcelain, sage and raspberry, light or dark, and goldsmith, always dark.
 
 <p align="center">
-  <img src="pouring.jpg" width="820" alt="A dose to draw: 15.25 ml in a 20 ml syringe, with a line where the plunger has to stop">
+  <img src="pouring.jpg" width="820" alt="A dose to draw: 36.50 ml in a 60 ml syringe, with a line where the plunger has to stop">
 </p>
 
 ## Install
