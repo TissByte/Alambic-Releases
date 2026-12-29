@@ -22,10 +22,12 @@
 </p>
 
 - **A recipe in four questions.** Your tastes, their character, the bottle, and the recipe is ready. A cylinder fills beside them with your answers.
+- **A guide, and advice in place.** “Making a liquid, step by step”: seven steps in order, each with a link to the screen where it is done. One quiet line of advice appears where a gesture is made, and a 10 ml trial lets you taste a flavor alone before you blend it.
 - **Exact doses.** Bottle, strength, flavors and base give every dose in milliliters, with a warning when something cannot work. Each one is a line that folds: closed, it says what to pour; open, it shows its sliders.
 - **The right syringe.** Each dose comes with the syringe to take, among yours, and a line where the plunger has to stop. Put in another amount, and the next doses adapt as far as they can.
 - **A base bought ready, or not.** One base already mixed, 50/50 or any other ratio, is one dose, and the app gives the ratio the bottle ends with. If you mix PG and VG yourself, one click takes the two apart.
 - **Whole boosters.** One, two, three or as many as fit, with the strength you get. For any other strength, the app says how many to open.
+- **The nicotine at the end.** A bottle is mixed without its nicotine and left to rest. Once it is ready, the cellar says how much to add. One setting puts it back with the other doses.
 - **Or a scale, read by the camera.** Point an iPhone or a webcam at its display and pour: the sound climbs as in a bottle being filled, beeps draw closer, a long note says stop, the next ingredient comes by itself.
 - **A tune for each recipe.** Every ingredient has its note, which rings when the dose is in. Shaken, the bottle plays them all.
 - **Several bottles.** Ten bottles of 30 ml are one liquid of 300 ml, mixed in one go. The app then says what each bottle weighs on the scale, and in the cellar they leave one by one.
