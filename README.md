@@ -21,7 +21,8 @@
   <img src="workshop.jpg" width="820" alt="A recipe in the workshop: one line for each dose with the syringe to take, its sliders, and the doses in a graduated cylinder">
 </p>
 
-- **A recipe in four questions.** Your tastes, their character, the bottle, and the recipe is ready. A cylinder fills beside them with your answers.
+- **A recipe in four questions.** Your tastes, their character, the bottle, and the recipe is ready. Simple, layered or complex: from two flavors to five. With no taste in mind, the app draws on thirty pairings of its own.
+- **Models to follow.** Fruit and cream, lemon tart, sweet tobacco and five more, one layer after the other: what each one is for, three flavors to choose from, and the dose to start with.
 - **A guide, and advice in place.** “Making a liquid, step by step”: seven steps in order, each with a link to the screen where it is done. One quiet line of advice appears where a gesture is made, and a 10 ml trial lets you taste a flavor alone before you blend it.
 - **Exact doses.** Bottle, strength, flavors and base give every dose in milliliters, with a warning when something cannot work. Each one is a line that folds: closed, it says what to pour; open, it shows its sliders.
 - **The right syringe.** Each dose comes with the syringe to take, among yours, and a line where the plunger has to stop. Put in another amount, and the next doses adapt as far as they can.
@@ -35,7 +36,7 @@
 - **Your flavors, compared.** Paste the link of a product found in a shop: it goes under the flavor of your recipes, with its price per milliliter, your stars and your remarks. The app never reads the page: shops open in your browser.
 - **Stock and cost.** Each container keeps its lot, its date, its price and what is left. A bottle that is stored takes its doses off it, and the workshop says what it costs. With an empty stock, the workshop keeps to the doses.
 - **A number, a label, a record.** Every bottle gets a batch number, a label at true size and a one-page record of what went in. If a lot turns out to be bad, the register gives the bottles it went into.
-- **Five themes.** Copper, porcelain, sage and raspberry, light or dark, and goldsmith, always dark.
+- **Five themes.** Copper, porcelain, sage and raspberry, light or dark, and goldsmith, always dark. The background of the pages is yours to choose too.
 
 <p align="center">
   <img src="pouring.jpg" width="820" alt="A dose to draw: 36.50 ml in a 60 ml syringe, with a line where the plunger has to stop">
